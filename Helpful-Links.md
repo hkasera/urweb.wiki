@@ -1,3 +1,4 @@
-## Tutorial Links
+## Helpful Links
 
-[http://www.expdev.net/urtutorial/](http://www.expdev.net/urtutorial/)
+[Tutorials](http://www.expdev.net/urtutorial/)
+[Developer Manual](http://www.impredicative.com/ur/manual.pdf)
